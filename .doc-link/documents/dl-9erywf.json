@@ -1,0 +1,79 @@
+{
+  "doc_link_id": "dl-9erywf",
+  "indexed_hash": "220755410bd01ce802633f44dfbbb0d238b2147871d11093580d69ab7ac68cca",
+  "last_check": {
+    "result": "success"
+  },
+  "path": "docs/rules/plugin_claude_code_authoring_guide.md",
+  "references": [
+    {
+      "check": {
+        "found_path": "docs/rules/plugin_claude_code_reference.md",
+        "result": "match",
+        "scope": "docs/rules"
+      },
+      "kind": "document",
+      "position": 0,
+      "recorded_path": "plugin_claude_code_reference.md",
+      "source_section_id": null,
+      "target_doc_id": "dl-vy6ynb",
+      "target_section_id": null
+    }
+  ],
+  "sections": [
+    {
+      "content_hash": "056bc0722a8e3108c5c98378db4dfa90ae86c0aedda87800ccf2c7c457de4db9",
+      "heading": "起動経路の選び方",
+      "position": 3,
+      "section_id": "dl-yfc1nw"
+    },
+    {
+      "content_hash": "30024e2e3424d88827c96f73c17b3e039006d45ebb5db5a0a0f5ba7843e486e4",
+      "heading": "多重防御",
+      "position": 6,
+      "section_id": "dl-d8eehw"
+    },
+    {
+      "content_hash": "6719138a103fe8d098646a486843df7d3d77c89efd0bf6e18569c5d0cf861fe9",
+      "heading": "別スキルの呼び出し [MANDATORY]",
+      "position": 7,
+      "section_id": "dl-3vx3fd"
+    },
+    {
+      "content_hash": "7606b03f094e09404e2c658d2ada59a146eff7c8faaf66aa8d7a90719f8bf8e3",
+      "heading": "Agent の完了の待ち方 [MANDATORY]",
+      "position": 8,
+      "section_id": "dl-5zrtpz"
+    },
+    {
+      "content_hash": "9d81ea04cd64d3e89e2ac60e3ff85d74231b49829448edf1727e195ee02b1dc4",
+      "heading": "継承型 SKILL",
+      "position": 4,
+      "section_id": "dl-y31fzt"
+    },
+    {
+      "content_hash": "f1b90d1ff7ea5d461823fdccb9174a5e32b5278c72488092a35e5858329d7a56",
+      "heading": "カスタム Agent",
+      "position": 5,
+      "section_id": "dl-qt8dw3"
+    },
+    {
+      "content_hash": "f36f13578f480efa95055d2332ada95e38c7349d0c72e85893593b3544dc262d",
+      "heading": "起動経路",
+      "position": 2,
+      "section_id": "dl-gwthh9"
+    },
+    {
+      "content_hash": "fe804c5c9eaaf480a44d2e46181c80c4e82df7fc0a72ac31d5c3157f1dfd0cce",
+      "heading": "名称",
+      "position": 1,
+      "section_id": "dl-496hj5"
+    },
+    {
+      "content_hash": "fec0b5fa26342e8ac90fc98b2264bb67cafbba302e7d0882baffa7a7bc8bbb1c",
+      "heading": "Claude Code 作成ガイド（SKILL / カスタム Agent）",
+      "position": 0,
+      "section_id": "dl-7k5ghp"
+    }
+  ]
+}

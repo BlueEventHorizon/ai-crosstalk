@@ -1,0 +1,47 @@
+{
+  "doc_link_id": "dl-d7qqg2",
+  "indexed_hash": "ee3614644e6e278015f79823e434ae065f77aa6e8a1cce32c661e67e601b43de",
+  "last_check": {
+    "result": "success"
+  },
+  "path": "docs/specs/crosstalk/design/ADR-013_reply_deadline_by_background_timer.md",
+  "references": [],
+  "sections": [
+    {
+      "content_hash": "2a730ef19de48853c11a54909ac763c7eb59b43141356e0bcb11e880942fda39",
+      "heading": "2.1 送信の直後に、上限時間だけ待つ `watch` をバックグラウンドで起動する",
+      "position": 3,
+      "section_id": "dl-ec3nzj"
+    },
+    {
+      "content_hash": "37342a5330da105596c3f44511e977ca64576799620abaa7d9cd86b84903df01",
+      "heading": "2. 決定",
+      "position": 2,
+      "section_id": "dl-zavmj5"
+    },
+    {
+      "content_hash": "62a4f96a7e6b887879094bb8cb09b2850d95a48ddd80cfc819f74e1affda6ad4",
+      "heading": "ADR-013 回答の未着を、バックグラウンドのタイマーで検知する",
+      "position": 0,
+      "section_id": "dl-kchp8f"
+    },
+    {
+      "content_hash": "76a8fda677f8bbaf5de45b309c11a70caf7d9c8b59831f3083de3793cae14b62",
+      "heading": "1. コンテキスト",
+      "position": 1,
+      "section_id": "dl-8b2221"
+    },
+    {
+      "content_hash": "c549c8dd6ab31a217f56c1cf89bad915ef60a64acc5a3993c53b0307dac15097",
+      "heading": "3. 検討した代替案",
+      "position": 4,
+      "section_id": "dl-s9r0s0"
+    },
+    {
+      "content_hash": "e37c3201f1831e2ca3791b25f40526437186cebb458cc3c679037735b5969776",
+      "heading": "4. 影響",
+      "position": 5,
+      "section_id": "dl-vbdh7j"
+    }
+  ]
+}

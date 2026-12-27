@@ -1,0 +1,119 @@
+{
+  "doc_link_id": "dl-d38jgz",
+  "indexed_hash": "3fb10d3cc3b6e64973ba913c25d51ebff8fdc3abb72cbcbaa795b8e53c2cc200",
+  "last_check": {
+    "result": "success"
+  },
+  "path": "docs/rules/plugin_implementation_guidelines.md",
+  "references": [],
+  "sections": [
+    {
+      "content_hash": "055a138df6600c9bfd535a36145a4fa2d16980033192a88ab018b00b90628be2",
+      "heading": "一時ファイルは `.temp/<plugin>/<skill>/` に `Write` ツールで書く [CRITICAL]",
+      "position": 5,
+      "section_id": "dl-q43w9q"
+    },
+    {
+      "content_hash": "1c54a40646a34cc3167b624fdb0adcb6486b91928bd747ad26baf2770e3c134b",
+      "heading": "スクリプト言語と依存 [IMPORTANT]",
+      "position": 1,
+      "section_id": "dl-xt2xdr"
+    },
+    {
+      "content_hash": "26e37dc46e9e3f2efb607e1408d4d6cebda1a94ec0686c5344e51cf423bf66af",
+      "heading": "編集しない対象",
+      "position": 15,
+      "section_id": "dl-0wb3fp"
+    },
+    {
+      "content_hash": "29ef58553f06602c1f9e980d50650b2e545cad40529bfeee5c168c4912c13dca",
+      "heading": "理由",
+      "position": 13,
+      "section_id": "dl-mw18ap"
+    },
+    {
+      "content_hash": "38f32f4c575109fa55737dd950c935132bb52c28ce278725e7f1437861be4cbb",
+      "heading": "スクリプトと文書の配置 [IMPORTANT]",
+      "position": 4,
+      "section_id": "dl-a137tm"
+    },
+    {
+      "content_hash": "4be82b74fe61a8c82ddedf24fc4070833319eb074fb8afcfabec085228197b16",
+      "heading": "他のコンポーネントへの窓口は SKILL だけ [MANDATORY]",
+      "position": 7,
+      "section_id": "dl-jsrrpx"
+    },
+    {
+      "content_hash": "6481652aea21437430b9d4e6a022e21d305725041a36ac0ca9b6a5f52b39d2d7",
+      "heading": "判断の手順",
+      "position": 12,
+      "section_id": "dl-pxhtvx"
+    },
+    {
+      "content_hash": "6e90aad65959443b0b94843460e86e4605a39bde805bdfd1e30d93f6e1d6b437",
+      "heading": "フォールバックを反射的に書かない [MANDATORY]",
+      "position": 10,
+      "section_id": "dl-ts63t3"
+    },
+    {
+      "content_hash": "6f5b7cd47e86814469e9973b04068f7c94ef057ff24ccb7538124a1f4a724c5e",
+      "heading": "禁止するパターン",
+      "position": 11,
+      "section_id": "dl-tt28gy"
+    },
+    {
+      "content_hash": "75109bedeede48282fde2d09a876f5b30e45883df24aded5a09e160430b8c601",
+      "heading": "SKILL.md にインラインスクリプトを書かない [CRITICAL]",
+      "position": 3,
+      "section_id": "dl-nr753e"
+    },
+    {
+      "content_hash": "7c07b0650427b8d256d9a8fe2cc3bd7023f0214c4fcf2dff38ebb53bf3f4f4cc",
+      "heading": "プラグイン実装ガイドライン",
+      "position": 0,
+      "section_id": "dl-6vqfhv"
+    },
+    {
+      "content_hash": "a94098640b3a67ba18fe180a525bbfb7f8f871fbbb4e6bdbcebd9ea21a45845f",
+      "heading": "テスト [CRITICAL]",
+      "position": 2,
+      "section_id": "dl-a9grrd"
+    },
+    {
+      "content_hash": "c3b0f749481b81e60e26ac5a67860b125471c57069f140642819c59b301828f9",
+      "heading": "配布物は開発用の文書を参照しない [MANDATORY]",
+      "position": 6,
+      "section_id": "dl-j1kw1n"
+    },
+    {
+      "content_hash": "cfdd6b65782209b16de4c46f7af5d1cbb1ff21396edfc4eb2a026303ba3457fd",
+      "heading": "バージョン関連ファイルは通常の作業で編集しない [CRITICAL]",
+      "position": 14,
+      "section_id": "dl-5kv5g1"
+    },
+    {
+      "content_hash": "d686c546a06198d4855a636c27c588aeb1e833f247fd979edbc9496617b8ecd8",
+      "heading": "使わないコードは削除する [IMPORTANT]",
+      "position": 8,
+      "section_id": "dl-05cqv1"
+    },
+    {
+      "content_hash": "eece485b6b8ec86507b3035e1ec845ae911c0a303dee5a9b5b9c3c39209c30c2",
+      "heading": "例外",
+      "position": 16,
+      "section_id": "dl-xsdezy"
+    },
+    {
+      "content_hash": "f5accce863c68107f4c9260ce9227851f6f204eed10c8217de49310effb11611",
+      "heading": "AI が解釈する入力にスクリプトのパーサーを使わない [CRITICAL]",
+      "position": 9,
+      "section_id": "dl-bzmr0q"
+    },
+    {
+      "content_hash": "f7f93f7276073838e81ea3416f5ec62f1ced6a70bdc20b4dd62c3d8213bcb287",
+      "heading": "理由",
+      "position": 17,
+      "section_id": "dl-2zb40m"
+    }
+  ]
+}

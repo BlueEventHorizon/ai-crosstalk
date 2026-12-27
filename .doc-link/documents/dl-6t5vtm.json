@@ -1,0 +1,113 @@
+{
+  "doc_link_id": "dl-6t5vtm",
+  "indexed_hash": "c97ec11a6f4e74802d53772f5c119812cf569fa4885690ab3b124261c85913c7",
+  "last_check": {
+    "result": "success"
+  },
+  "path": "docs/specs/crosstalk/requirements/APP-003_crosstalk-overview_spec.md",
+  "references": [],
+  "sections": [
+    {
+      "content_hash": "04d9e14d6b0435840a296790af9970b83eb282aa4fa2a33ca5120f5db6a544ae",
+      "heading": "非機能要件",
+      "position": 12,
+      "section_id": "dl-6k1j15"
+    },
+    {
+      "content_hash": "3643d3232c1669d73bc122972c8d05e8c7d84a5ef89e095415cd757a44f313d3",
+      "heading": "全体構成",
+      "position": 8,
+      "section_id": "dl-xxvs73"
+    },
+    {
+      "content_hash": "36a61cc26b88f446c9285afc7c844579b4bb75a372c1a72f1825fc4c454f1799",
+      "heading": "成功の定義",
+      "position": 6,
+      "section_id": "dl-5wpefq"
+    },
+    {
+      "content_hash": "41071e3b0bbe1bcac61eb4b8b19ace9ca7a9c5cc8c23c7ee15f282b44c691bc2",
+      "heading": "主要シナリオ",
+      "position": 10,
+      "section_id": "dl-kjjn3b"
+    },
+    {
+      "content_hash": "4dc20b5b7152b68e345500c3102149bca2deb88bcb5a03309bb0a676c0f51ba1",
+      "heading": "検証環境",
+      "position": 14,
+      "section_id": "dl-cgnacp"
+    },
+    {
+      "content_hash": "5614b8ab81e783c605150885a7f55137f59db61d83beb0216642ddb1b1859d70",
+      "heading": "スコープ",
+      "position": 11,
+      "section_id": "dl-gsxtc4"
+    },
+    {
+      "content_hash": "6a20e93282f06ed1a4fa4cd54d85398e8d99e5dc5746e8308190e9d96a46ef8d",
+      "heading": "前提条件",
+      "position": 4,
+      "section_id": "dl-ym126g"
+    },
+    {
+      "content_hash": "70864b16cca3338b042766180851923171eaf55410a2f2f32a369c3bdcdcc796",
+      "heading": "メタデータ",
+      "position": 1,
+      "section_id": "dl-2nh840"
+    },
+    {
+      "content_hash": "7ff57754ad72674ed697841514f456bedd76f57d313e61602d9d433ce591c769",
+      "heading": "提供価値",
+      "position": 5,
+      "section_id": "dl-z5sr0f"
+    },
+    {
+      "content_hash": "9ef66f205f9e1e65e62c308c17cafccff2c2111a0665ac4950f9c2fb82276722",
+      "heading": "用語",
+      "position": 7,
+      "section_id": "dl-5yvjy9"
+    },
+    {
+      "content_hash": "a6aa69ac3e2698185056f010ff7c36c38f63852e51271a1791d9f0b1db9f0a99",
+      "heading": "未確定事項",
+      "position": 16,
+      "section_id": "dl-fykt9z"
+    },
+    {
+      "content_hash": "adafc79b37279a8a005ce614e861d4486ecb17e5b862ff15ae8f9b6c9207a914",
+      "heading": "対象ユーザー",
+      "position": 3,
+      "section_id": "dl-f76xcx"
+    },
+    {
+      "content_hash": "c18f71328d4b0fcc0126f201a9fce6efd5474eeb2873326dcb15d22068d53f3d",
+      "heading": "検証結果",
+      "position": 13,
+      "section_id": "dl-8dbtfj"
+    },
+    {
+      "content_hash": "e2945cc3dde9e2da1b6c7212970ec1af4267499097e1d590e59663dcc7a6521c",
+      "heading": "概要",
+      "position": 2,
+      "section_id": "dl-e8391t"
+    },
+    {
+      "content_hash": "e7e7114dc9de35e5800c5ed873d24ee8eee03e93d4fdc96a13ea8784e50b14d6",
+      "heading": "結果",
+      "position": 15,
+      "section_id": "dl-2f0q71"
+    },
+    {
+      "content_hash": "e8a89c4148cc796a027484ab1474bf959f6df1e03337007da92f1d4d54243546",
+      "heading": "APP-003 crosstalk プラグイン概要 要件定義書",
+      "position": 0,
+      "section_id": "dl-f34zkz"
+    },
+    {
+      "content_hash": "f1dc677f81aebf7e5d112ad843a4169852ede0f4847c3c801aec3199a348dd7d",
+      "heading": "通信路の性質",
+      "position": 9,
+      "section_id": "dl-rb32yn"
+    }
+  ]
+}

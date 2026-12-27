@@ -1,0 +1,215 @@
+{
+  "doc_link_id": "dl-zyt1h8",
+  "indexed_hash": "8d0e53de210f6bf8e53b25fce1bffffe0292607bb7b019d9b9cdd6c243e2a240",
+  "last_check": {
+    "result": "success"
+  },
+  "path": "docs/specs/crosstalk/design/DES-011_crosstalk_plugin_design.md",
+  "references": [],
+  "sections": [
+    {
+      "content_hash": "0fcbb686762536a3e1c26e5d1184418cbbf772b966e79b16998124ae57d6267a",
+      "heading": "4.7 回答の受け取りと未着の検知",
+      "position": 18,
+      "section_id": "dl-a58d56"
+    },
+    {
+      "content_hash": "150b95293cd70aa6bf113a708d98a150ac7ef3c463d7862ee6cc2a22b5d55ebd",
+      "heading": "DES-011 crosstalk プラグイン 設計書",
+      "position": 0,
+      "section_id": "dl-eve7d1"
+    },
+    {
+      "content_hash": "19411b118e8a2b2e0bd73c360111014078a6c6dd4cd08c4bc16b31165367f62c",
+      "heading": "5.2 シーケンス図（UC-1）",
+      "position": 21,
+      "section_id": "dl-yjrkmb"
+    },
+    {
+      "content_hash": "1fba9ddfb24b2a75c6e0236b96bf05f5b384be9ade968972e69ed96e24fc3c02",
+      "heading": "4.5 送信（send）",
+      "position": 16,
+      "section_id": "dl-xj15a8"
+    },
+    {
+      "content_hash": "2a3f914f195070f2a6571588d4e8cc41e3620c52a1b69e036eb300798947260e",
+      "heading": "3.2 クラス図",
+      "position": 9,
+      "section_id": "dl-zwgv52"
+    },
+    {
+      "content_hash": "2ab71c31f68d036a7ce8e3151d137be5f4f02b13f67ab2dfced706205fc03b26",
+      "heading": "3.3 CLI の契約",
+      "position": 10,
+      "section_id": "dl-j3cj5q"
+    },
+    {
+      "content_hash": "36238deda415b1938086f3226e4e65bea8e7a13bd8c7ada3c3d2ec60f026de67",
+      "heading": "5. ユースケース設計",
+      "position": 19,
+      "section_id": "dl-3hy9hv"
+    },
+    {
+      "content_hash": "3bd6836aa8ee9bfbf2b76a1dde46ae28ef051a26d97e573d51c0160f6eec8cc1",
+      "heading": "2.2 構成図",
+      "position": 4,
+      "section_id": "dl-hsys2x"
+    },
+    {
+      "content_hash": "40920b8784f133bf7bde5ea29307c3bb2d45438f603291226a29f03a66cc3894",
+      "heading": "6.2 skill の起動方法",
+      "position": 25,
+      "section_id": "dl-w03bh2"
+    },
+    {
+      "content_hash": "429ed3c9d26bd74b0d56cd432dfa77db18e3cd5dec34a6214bc01f77427ce1e6",
+      "heading": "3. モジュール設計",
+      "position": 7,
+      "section_id": "dl-05m4vc"
+    },
+    {
+      "content_hash": "43c207cff4d8d41477ded55b9779385a9706648d315d183492f154ffe14e0742",
+      "heading": "9.1 単体テスト",
+      "position": 30,
+      "section_id": "dl-hxfx7d"
+    },
+    {
+      "content_hash": "522bf9f3c02573968657dff96486e9bd8c02f4a954f9ab593302cc1105bf8e0c",
+      "heading": "5.1 ユースケース一覧",
+      "position": 20,
+      "section_id": "dl-5zyv28"
+    },
+    {
+      "content_hash": "535b0b02b131b9e36e8a4b0ece290e624636f619f0e5cb12fa76f0dbf2684bd9",
+      "heading": "1. 概要",
+      "position": 1,
+      "section_id": "dl-sajxbm"
+    },
+    {
+      "content_hash": "620c166bff80b3c79b98ffebcd38d0765706fa3ae7e9e822a249b9617c6ad6e7",
+      "heading": "4. 処理設計",
+      "position": 11,
+      "section_id": "dl-dbxgp6"
+    },
+    {
+      "content_hash": "72705bc4c9827e4986f456c60478b4b19ca8f9bbf5de3dd2dd92264e1f805f1e",
+      "heading": "5.3 シーケンス図（UC-3）",
+      "position": 22,
+      "section_id": "dl-gykbm3"
+    },
+    {
+      "content_hash": "782bce32e28c69b510ec017bf78f568c8d60bfdd7ef6838b46d0ef92c676679b",
+      "heading": "2. アーキテクチャ概要",
+      "position": 2,
+      "section_id": "dl-2cftjs"
+    },
+    {
+      "content_hash": "7a91690ea13901af4e52d5604721419297c5d2e84fab15b696bbe2addc3cf302",
+      "heading": "6. 承認と安全の設計",
+      "position": 23,
+      "section_id": "dl-yhgb16"
+    },
+    {
+      "content_hash": "857d916f8f60f0b7eefbc1aa742889ea79693e2b8cefa32d11bb20c3ed361156",
+      "heading": "4.2 宛先解決（resolve）",
+      "position": 13,
+      "section_id": "dl-mt5fss"
+    },
+    {
+      "content_hash": "86898f5d8a72014a13108bb799e10929900b5f0491c7f311809e569e276f9412",
+      "heading": "2.1 責務の分担",
+      "position": 3,
+      "section_id": "dl-q0h97d"
+    },
+    {
+      "content_hash": "8ff7a6751293f7d23dadaaf03bb81df94ba521eff0da10f9bff64db8294c4ae2",
+      "heading": "8. 使用する既存コンポーネント",
+      "position": 28,
+      "section_id": "dl-r7trzq"
+    },
+    {
+      "content_hash": "9652bfb7ea160f2a39b0eb0a966901e58fbaa82c3d5929c334f31570154ade8a",
+      "heading": "4.6 CSM の候補からの提案と送信（AI が行う）",
+      "position": 17,
+      "section_id": "dl-90ptdw"
+    },
+    {
+      "content_hash": "9bcb65760b42e3e172c7c9596eb22baa6a2caee1aef5179cc872029ce6095565",
+      "heading": "9.3 skill の検証",
+      "position": 32,
+      "section_id": "dl-ttbr78"
+    },
+    {
+      "content_hash": "a2bd49eedde82a36c4b6a744bb9650a06cc2566c82eea661b30aa966a7f262ef",
+      "heading": "3.1 モジュール一覧",
+      "position": 8,
+      "section_id": "dl-f28zsh"
+    },
+    {
+      "content_hash": "b2ee026a61f80cfab9bb9df538d36cf6d3545f8f072381bd54e4eea1c0c17dc6",
+      "heading": "10. 保証しないこと",
+      "position": 33,
+      "section_id": "dl-hgg4px"
+    },
+    {
+      "content_hash": "b2efdfd2fe2b746c44ebb1a57bb27d2036fd358a20027ba5c358c118dea634ad",
+      "heading": "4.3 受信側の状態確認（state）",
+      "position": 14,
+      "section_id": "dl-1zryqb"
+    },
+    {
+      "content_hash": "b5d035f2d768a71370b2103d69d5b682342c447b06f8456a9e77e2516008adbe",
+      "heading": "4.1 通信路の判定（detect）",
+      "position": 12,
+      "section_id": "dl-21bsdm"
+    },
+    {
+      "content_hash": "be052dbd79b080ac16623fbaa6527cd78c125ea5226fc2fc9d05ac90ebdb91eb",
+      "heading": "2.3 配布物の構成",
+      "position": 5,
+      "section_id": "dl-0pc1ej"
+    },
+    {
+      "content_hash": "d59928f440279cbc86db07b1b31f97861a7289fb9504f621c83f0fe541c0f05d",
+      "heading": "2.4 設計上の制約",
+      "position": 6,
+      "section_id": "dl-qh0dtr"
+    },
+    {
+      "content_hash": "db9abfc0d35d224fb3547b865817ba2571fb9522dde93be3876cc7a3ba53d023",
+      "heading": "7. エラーハンドリング",
+      "position": 27,
+      "section_id": "dl-46h2by"
+    },
+    {
+      "content_hash": "dc9a6691032f6c7a86d4fcb0cc857d6c0b0ece53ed9c521692f30ebc39215d0b",
+      "heading": "4.4 メッセージの生成（compose）",
+      "position": 15,
+      "section_id": "dl-38qpfx"
+    },
+    {
+      "content_hash": "e7661f62ebf463f0d0f1b49a3b21e172cd62e27b7d01b32a8dca6c709d989aff",
+      "heading": "6.3 外部データの扱い",
+      "position": 26,
+      "section_id": "dl-55ymsr"
+    },
+    {
+      "content_hash": "f2e062f234e3ae7df584797152e03d5c650a0753f8357ef26f69fb9e4145d052",
+      "heading": "6.1 承認",
+      "position": 24,
+      "section_id": "dl-y620x4"
+    },
+    {
+      "content_hash": "f51215e14fdd083d3b1f17049380e6e75d3579d574e28e8f72fd9df3ab7e8491",
+      "heading": "9. テスト設計",
+      "position": 29,
+      "section_id": "dl-c6ahnh"
+    },
+    {
+      "content_hash": "f668848d6d4a2c1d0d4d89a068c9225918e634b417fa7114f2618ab4987797ba",
+      "heading": "9.2 統合テスト（実機・手動）",
+      "position": 31,
+      "section_id": "dl-bttyfx"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "doc_link_id": "dl-be0fc2",
+  "indexed_hash": "22182583b32911996348963428982a6ed11e85575ac12da3218437a0ad3edf8e",
+  "last_check": {
+    "result": "success"
+  },
+  "path": "docs/specs/crosstalk/design/ADR-012_send_command_not_preapproved.md",
+  "references": [],
+  "sections": [
+    {
+      "content_hash": "0b2defdb32246899c44e97481bd1a10bdcea0ac7a37662ffa2eea35d2adff66b",
+      "heading": "2.1 送信の手段は事前承認しない",
+      "position": 3,
+      "section_id": "dl-xd0sat"
+    },
+    {
+      "content_hash": "459db7d4602baa62e23e8fbb9c45215396741ec361ca7c1863377ae91c5f4772",
+      "heading": "3. 検討した代替案",
+      "position": 4,
+      "section_id": "dl-d16e1j"
+    },
+    {
+      "content_hash": "490e4e2daad5df6c70b04df91c1ea205c4be6eb60b0e2e62104b8610c61f6d00",
+      "heading": "ADR-012 送信コマンドを事前承認しない",
+      "position": 0,
+      "section_id": "dl-fcnhk7"
+    },
+    {
+      "content_hash": "6a5838d57db0dc21645b8503934859e6a4cfb3f3fa119ba254d6ab8273f3511c",
+      "heading": "2. 決定",
+      "position": 2,
+      "section_id": "dl-4jyrm2"
+    },
+    {
+      "content_hash": "8187871eaf48cca8c022288ff30f596137c32a815180c15d8ac9d78a50670996",
+      "heading": "1. コンテキスト",
+      "position": 1,
+      "section_id": "dl-jj525b"
+    },
+    {
+      "content_hash": "d77a01538347de9090c5fe5a70c9b2b6c9f83ff15b6bec998c006e7f78caf930",
+      "heading": "4. 影響",
+      "position": 5,
+      "section_id": "dl-s1vk0m"
+    }
+  ]
+}

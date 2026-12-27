@@ -1,0 +1,10 @@
+{
+  "applied_hash": "22182583b32911996348963428982a6ed11e85575ac12da3218437a0ad3edf8e",
+  "content_hash": "",
+  "doc_link_id": "dl-be0fc2",
+  "keywords": [],
+  "purpose": "",
+  "summary": [],
+  "tasks": [],
+  "title": "ADR-012 送信コマンドを事前承認しない"
+}

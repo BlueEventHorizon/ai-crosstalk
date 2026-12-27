@@ -1,0 +1,59 @@
+{
+  "doc_link_id": "dl-gzbjfv",
+  "indexed_hash": "6fe59116649836c06f5c762c13bbac2631f122ef73fda6bc0fff8a8211f6d3c8",
+  "last_check": {
+    "result": "success"
+  },
+  "path": "docs/rules/plugin_script_error_output_rules.md",
+  "references": [],
+  "sections": [
+    {
+      "content_hash": "1276fa41c622df1a379d6e64e75b85c9b6fc7c3e8dde0ad8b7e86a6d3a62e60e",
+      "heading": "標準出力",
+      "position": 5,
+      "section_id": "dl-a1kyjd"
+    },
+    {
+      "content_hash": "404ac344e7fae6cafb71e5a0581d64b151b45dfbe1a4320c376a7128ba1358d7",
+      "heading": "呼び出し側 [MANDATORY]",
+      "position": 4,
+      "section_id": "dl-a9rmyx"
+    },
+    {
+      "content_hash": "405e265e447c1c3d85667fbae8830fd594e81dfc161506d9502b8c5ef5b8ea20",
+      "heading": "例外",
+      "position": 7,
+      "section_id": "dl-8tq6yd"
+    },
+    {
+      "content_hash": "59016d8462d415f9c77ea19c4b95395c27fc7773e254d51671de0f1d54f820b4",
+      "heading": "終了コード [MANDATORY]",
+      "position": 1,
+      "section_id": "dl-87k6jj"
+    },
+    {
+      "content_hash": "6bcbf80d7f09b40257f9930a49e03b43f21e318ef07258a9afdf8a847c487ede",
+      "heading": "`3` 以上に共通の意味を置かない理由",
+      "position": 2,
+      "section_id": "dl-7xhtvk"
+    },
+    {
+      "content_hash": "a2cd333e83f3e4eaa54d371464fdc5943fe288e74610c760f291ce17ce074d69",
+      "heading": "script のエラー出力",
+      "position": 0,
+      "section_id": "dl-0byqxp"
+    },
+    {
+      "content_hash": "b3a8552811e7f94b83977b29eaa55c191e6de0087fcbc3c0e2583daae6651247",
+      "heading": "終了コードの宣言 [MANDATORY]",
+      "position": 3,
+      "section_id": "dl-y6529c"
+    },
+    {
+      "content_hash": "ff1e73b29c784b63d7737564d21ccae2a2b145e065ead4b8b028117b357b4928",
+      "heading": "標準エラー出力",
+      "position": 6,
+      "section_id": "dl-0p9dsz"
+    }
+  ]
+}

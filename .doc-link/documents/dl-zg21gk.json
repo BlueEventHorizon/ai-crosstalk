@@ -1,0 +1,65 @@
+{
+  "doc_link_id": "dl-zg21gk",
+  "indexed_hash": "a5c17255a43785e1a52fbb86ff6e4a2dfea74d2cd4d21ced5c111a9b6f3a2677",
+  "last_check": {
+    "result": "success"
+  },
+  "path": "docs/rules/plugin_uv_usage_rules.md",
+  "references": [],
+  "sections": [
+    {
+      "content_hash": "06d09bb6f5f224b0ad7478db06af91d5f65f6c460a3cfc7916aeb68abe0bde80",
+      "heading": "依存の宣言の置き場",
+      "position": 2,
+      "section_id": "dl-yedy6x"
+    },
+    {
+      "content_hash": "1c2b8ac82fb1780acb581eac4e10a688573939c0eb61501c2657944fe6c1060d",
+      "heading": "Python の版",
+      "position": 8,
+      "section_id": "dl-sxz1mm"
+    },
+    {
+      "content_hash": "37359e53acf9e60960cc99fe77207f61c2d7b84fccc04836f588aa76a3af3992",
+      "heading": "適用範囲",
+      "position": 1,
+      "section_id": "dl-ht7ycx"
+    },
+    {
+      "content_hash": "38f6b680d46f83049b99340e8f7190be174bbdc493ad8f29457be58b68bfb21e",
+      "heading": "更新",
+      "position": 6,
+      "section_id": "dl-b9mcw8"
+    },
+    {
+      "content_hash": "4ce7cace25de3af13879a3c527d31b2ad985866493a91809d5128153c94ef080",
+      "heading": "公開直後の版を取り込まない",
+      "position": 7,
+      "section_id": "dl-j32yh1"
+    },
+    {
+      "content_hash": "88ec3846b4c2175e893bdb88d78c393750569ff24a98756a90c6fa5564076d17",
+      "heading": "ロック",
+      "position": 5,
+      "section_id": "dl-z049nm"
+    },
+    {
+      "content_hash": "bd167918538ff7316bdb19200fca1e57b2947f0968b043f7e9cca77de99fef00",
+      "heading": "依存の追加と削除 [MANDATORY]",
+      "position": 4,
+      "section_id": "dl-4rzwgz"
+    },
+    {
+      "content_hash": "e5da34f802fd40a2e34459052b93a649815e4dca630f2066b14b4a479e133009",
+      "heading": "uv 利用ルール",
+      "position": 0,
+      "section_id": "dl-vbh39f"
+    },
+    {
+      "content_hash": "f1059e6a492cc37c5abd392c0f0e74dbe1a84893e11febbdc87be7d6bba26c22",
+      "heading": "実行 [MANDATORY]",
+      "position": 3,
+      "section_id": "dl-g8w64t"
+    }
+  ]
+}
