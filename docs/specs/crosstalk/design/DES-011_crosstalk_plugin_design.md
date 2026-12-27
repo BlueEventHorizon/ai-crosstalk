@@ -58,7 +58,7 @@ crosstalk/
 - 配布物（SKILL.md、scripts、references、コメント）から、開発リポジトリの文書（要件 ID、設計 ID、ADR、Issue 番号）を参照しない。配布先のプロジェクトには存在しないため
 - Python 3 の標準ライブラリだけを使う。外部パッケージを必要としない
 - 検証した版は Orca 1.4.216 / herdr 0.8.2 / Claude Code 2.1.284 / Codex CLI 0.158.0。他の版での動作は保証しない（§10）。出力の形式が期待と異なるときは、script は推測で続行せず、`status: error` を返す
-- 送信は 1 通ごとに承認を得る。承認の規則は SKILL.md に書き、`send` を事前承認しない（[ADR-012](ADR-012_send_command_not_preapproved.md)）
+- 送信は 1 通ごとに承認を得る。承認の規則は SKILL.md に書き、`send` を事前承認しない（[ADR-012][dl-be0fc2]）
 
 ## 3. モジュール設計<!-- dl-05m4vc -->
 
@@ -211,7 +211,7 @@ CSM は受信側の記録に送信元が残るため、「ユーザー入力で�
 
 ### 4.7 回答の受け取りと未着の検知<!-- dl-a58d56 -->
 
-送信側は、送信後にターンを開いたままにしない。回答は新しい入力として届く。未着は、送信の直後に `watch` をバックグラウンドで起動して検知する（[ADR-013](ADR-013_reply_deadline_by_background_timer.md)）。
+送信側は、送信後にターンを開いたままにしない。回答は新しい入力として届く。未着は、送信の直後に `watch` をバックグラウンドで起動して検知する（[ADR-013][dl-d7qqg2]）。
 
 - 送信の直後に、送信済みで回答待ちであることをユーザーに提示する（全通信路共通）
 - `watch` は、上限時間（既定 60 秒。ユーザーが指定すれば、その値）まで待って終了する。終了時に受信側の状態（herdr は `blocked` を含む）を取得して返す
@@ -221,7 +221,7 @@ CSM は受信側の記録に送信元が残るため、「ユーザー入力で�
 - 未着を報告したあとに、対応づけが成り立つ回答（herdr / Orca は依頼 ID が一致、CSM は宛先のセッションから届いたもの）が届いたときも、回答として提示する
 - 対応づけが成り立たない入力（依頼 ID が一致しない入力、CSM で宛先以外のセッションから届いたメッセージ）は、crosstalk の回答として扱わず、届いた内容をそのまま提示する
 - CSM は依頼 ID を付けないため、回答の対応づけは、宛先に選んだセッションから届いた `cross-session-message`（`from-name` が宛先のセッション名）で行う。同じセッションから複数のメッセージが届いたときは、本文から AI が回答かを判断する
-- 回答の受け取り方式は、要件の検証結果に基づき、返信コマンドを基本とする（[ADR-014](ADR-014_reply_by_return_command.md)）
+- 回答の受け取り方式は、要件の検証結果に基づき、返信コマンドを基本とする（[ADR-014][dl-bpb8wk]）
 
 ## 5. ユースケース設計<!-- dl-3hy9hv -->
 
@@ -301,7 +301,7 @@ sequenceDiagram
 - 宛先の解決結果のうち、通信路が取得できない項目（herdr のブランチなど）は、省略せず「取得不可」と明示する
 - 受信側の状態が `unknown` のときは、確認できなかった旨を提示に添える
 - ユーザー自身の行動の表明を承認とみなさない旨を、SKILL.md に書く
-- `send` と `SendMessage` は、SKILL.md の `allowed-tools` に含めない。含めると、権限の確認が省かれるため（[ADR-012](ADR-012_send_command_not_preapproved.md)）。読み取りだけの `detect` `resolve` `state` `compose` `watch`、候補一覧の `ListAgents`、`watch` を止める `TaskStop` は事前承認する
+- `send` と `SendMessage` は、SKILL.md の `allowed-tools` に含めない。含めると、権限の確認が省かれるため（[ADR-012][dl-be0fc2]）。読み取りだけの `detect` `resolve` `state` `compose` `watch`、候補一覧の `ListAgents`、`watch` を止める `TaskStop` は事前承認する
   - `crosstalk.py` は 1 本の CLI なので、Bash の許可はサブコマンドごとに列挙する。形は `Bash(python3 ${CLAUDE_SKILL_DIR}/scripts/crosstalk.py detect *)` で、`detect` `resolve` `state` `compose` `watch` の 5 つについて 1 行ずつ書く
   - サブコマンドを問わない 1 本の許可（`crosstalk.py *` など）は書かない。`send` まで事前承認されるため
   - 起動パスは `${CLAUDE_SKILL_DIR}` で書く。Claude Code が SKILL.md の本文と `allowed-tools` の Bash の規則の両方で展開するため、許可の対象と実行するコマンドが同じ表記で一致する
@@ -372,5 +372,9 @@ CSM では、受信側が保留・拒否したとき、`[Cross-session delivery 
 - 確認から送信までの間に受信側の状態が変わる競合は、対象外とする（要件のスコープ外）
 - 検証した版（§2.4）以外での動作は保証しない。出力の形式が変わったときは、script が `error` を返して止まる
 - 会話が圧縮されて依頼 ID や往復の数が失われた場合、回答の対応づけや往復の制限が働かないことがある。会話上の情報に頼るためである
-- 承認した本文と、`send` に渡す本文が同じであることは、script では検証しない。AI が SKILL.md の手順に従って、承認を得た本文をそのまま渡すことに依存する。権限の確認が有効な設定では、実行するコマンドと本文が確認として示される（[ADR-012](ADR-012_send_command_not_preapproved.md)）
+- 承認した本文と、`send` に渡す本文が同じであることは、script では検証しない。AI が SKILL.md の手順に従って、承認を得た本文をそのまま渡すことに依存する。権限の確認が有効な設定では、実行するコマンドと本文が確認として示される（[ADR-012][dl-be0fc2]）
 - ヘッダの送信元と依頼 ID は自己申告であり、herdr / Orca では受信側も送信側も、届いた入力をユーザーの入力と区別できない
+
+[dl-be0fc2]: ADR-012_send_command_not_preapproved.md "01b2eba32a01 dl-be0fc2"
+[dl-d7qqg2]: ADR-013_reply_deadline_by_background_timer.md "41400bc896fe dl-d7qqg2"
+[dl-bpb8wk]: ADR-014_reply_by_return_command.md "171dc19d7f88 dl-bpb8wk"

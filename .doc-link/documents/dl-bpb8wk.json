@@ -1,11 +1,25 @@
 {
   "doc_link_id": "dl-bpb8wk",
-  "indexed_hash": "9c9ad641613fb6720d2536b914ba036073697b7683008c7b11455b0811eb93ee",
+  "indexed_hash": "171dc19d7f883a69005690642889a31b6872375f39febf265a750e44e73b7108",
   "last_check": {
     "result": "success"
   },
   "path": "docs/specs/crosstalk/design/ADR-014_reply_by_return_command.md",
-  "references": [],
+  "references": [
+    {
+      "check": {
+        "found_path": "docs/specs/crosstalk/requirements/FNC-017_reply-retrieval_spec.md",
+        "result": "match",
+        "scope": "docs/specs/crosstalk/requirements"
+      },
+      "kind": "document",
+      "position": 0,
+      "recorded_path": "../requirements/FNC-017_reply-retrieval_spec.md",
+      "source_section_id": null,
+      "target_doc_id": "dl-nzsyzh",
+      "target_section_id": null
+    }
+  ],
   "sections": [
     {
       "content_hash": "06ccbbfa1cb2243ea5086369425a48cd6754b9ebd439a6575389c0c2f2a511ec",
@@ -20,22 +34,22 @@
       "section_id": "dl-mh423s"
     },
     {
-      "content_hash": "606e60a0d0d4a862f475b4eb6c28e9c4bc7c1a5696c00a732275d3e180fe22ae",
-      "heading": "ADR-014 回答の受け取りに、受信側の返信コマンドを使う",
-      "position": 0,
-      "section_id": "dl-y5frp9"
-    },
-    {
-      "content_hash": "763831dfdd66c4858d31a0bd9163877c8ee39cf6e7c07ad867cd84dce04e8048",
+      "content_hash": "5d55574d555a4b278a14051a25b5808782de0ae77ec94922d44e70503fdcdd64",
       "heading": "1. コンテキスト",
       "position": 1,
       "section_id": "dl-pmt1y6"
     },
     {
-      "content_hash": "ca4d855e3ed7f778fc2d3e5ec785dc291e61fd5b15229ff974ee2fbfbdfeb0e9",
+      "content_hash": "7a0ec5d30b9ee93c92cb5fb80c004a2a536f3caa73ddb075f14efbdbcddfbb53",
       "heading": "4. 影響",
       "position": 5,
       "section_id": "dl-9ppqfb"
+    },
+    {
+      "content_hash": "b23cb355ef128e16dbd7f9bc06df3fe183f356c9ab6a0c1be731acf112c3bfda",
+      "heading": "ADR-014 回答の受け取りに、受信側の返信コマンドを使う",
+      "position": 0,
+      "section_id": "dl-y5frp9"
     },
     {
       "content_hash": "cdfbbc03c3415fdd4fcae03395856c0cc76964725b2e9192c2191d03710ba068",

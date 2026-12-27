@@ -1,24 +1,52 @@
 {
   "doc_link_id": "dl-zyt1h8",
-  "indexed_hash": "8d0e53de210f6bf8e53b25fce1bffffe0292607bb7b019d9b9cdd6c243e2a240",
+  "indexed_hash": "1cc3f5fb2d8342f40de21f96b278a6e34e729061a8aec3d249494c9f601fbbe0",
   "last_check": {
     "result": "success"
   },
   "path": "docs/specs/crosstalk/design/DES-011_crosstalk_plugin_design.md",
-  "references": [],
-  "sections": [
+  "references": [
     {
-      "content_hash": "0fcbb686762536a3e1c26e5d1184418cbbf772b966e79b16998124ae57d6267a",
-      "heading": "4.7 回答の受け取りと未着の検知",
-      "position": 18,
-      "section_id": "dl-a58d56"
-    },
-    {
-      "content_hash": "150b95293cd70aa6bf113a708d98a150ac7ef3c463d7862ee6cc2a22b5d55ebd",
-      "heading": "DES-011 crosstalk プラグイン 設計書",
+      "check": {
+        "found_path": "docs/specs/crosstalk/design/ADR-012_send_command_not_preapproved.md",
+        "result": "match",
+        "scope": "docs/specs/crosstalk/design"
+      },
+      "kind": "document",
       "position": 0,
-      "section_id": "dl-eve7d1"
+      "recorded_path": "ADR-012_send_command_not_preapproved.md",
+      "source_section_id": null,
+      "target_doc_id": "dl-be0fc2",
+      "target_section_id": null
     },
+    {
+      "check": {
+        "found_path": "docs/specs/crosstalk/design/ADR-013_reply_deadline_by_background_timer.md",
+        "result": "match",
+        "scope": "docs/specs/crosstalk/design"
+      },
+      "kind": "document",
+      "position": 1,
+      "recorded_path": "ADR-013_reply_deadline_by_background_timer.md",
+      "source_section_id": null,
+      "target_doc_id": "dl-d7qqg2",
+      "target_section_id": null
+    },
+    {
+      "check": {
+        "found_path": "docs/specs/crosstalk/design/ADR-014_reply_by_return_command.md",
+        "result": "match",
+        "scope": "docs/specs/crosstalk/design"
+      },
+      "kind": "document",
+      "position": 2,
+      "recorded_path": "ADR-014_reply_by_return_command.md",
+      "source_section_id": null,
+      "target_doc_id": "dl-bpb8wk",
+      "target_section_id": null
+    }
+  ],
+  "sections": [
     {
       "content_hash": "19411b118e8a2b2e0bd73c360111014078a6c6dd4cd08c4bc16b31165367f62c",
       "heading": "5.2 シーケンス図（UC-1）",
@@ -42,6 +70,12 @@
       "heading": "3.3 CLI の契約",
       "position": 10,
       "section_id": "dl-j3cj5q"
+    },
+    {
+      "content_hash": "2e943aee131ad76d6f6879e9d82d2626256f4f4136c434bbd4adde98ec4cad49",
+      "heading": "4. 処理設計",
+      "position": 11,
+      "section_id": "dl-dbxgp6"
     },
     {
       "content_hash": "36238deda415b1938086f3226e4e65bea8e7a13bd8c7ada3c3d2ec60f026de67",
@@ -86,10 +120,10 @@
       "section_id": "dl-sajxbm"
     },
     {
-      "content_hash": "620c166bff80b3c79b98ffebcd38d0765706fa3ae7e9e822a249b9617c6ad6e7",
-      "heading": "4. 処理設計",
-      "position": 11,
-      "section_id": "dl-dbxgp6"
+      "content_hash": "64e0842dc43a369b1fea8b83813b08c7166047a47993094e04cfdcce9b2e7be8",
+      "heading": "6.1 承認",
+      "position": 24,
+      "section_id": "dl-y620x4"
     },
     {
       "content_hash": "72705bc4c9827e4986f456c60478b4b19ca8f9bbf5de3dd2dd92264e1f805f1e",
@@ -98,16 +132,22 @@
       "section_id": "dl-gykbm3"
     },
     {
-      "content_hash": "782bce32e28c69b510ec017bf78f568c8d60bfdd7ef6838b46d0ef92c676679b",
+      "content_hash": "79e6ffdacb642557e4e420d6129857a722ff98efc2345491711dae8c6b58d53a",
       "heading": "2. アーキテクチャ概要",
       "position": 2,
       "section_id": "dl-2cftjs"
     },
     {
-      "content_hash": "7a91690ea13901af4e52d5604721419297c5d2e84fab15b696bbe2addc3cf302",
-      "heading": "6. 承認と安全の設計",
-      "position": 23,
-      "section_id": "dl-yhgb16"
+      "content_hash": "7c3d824b749196be00696438dd25efc1718093e3082240d52dc6cff39077271c",
+      "heading": "10. 保証しないこと",
+      "position": 33,
+      "section_id": "dl-hgg4px"
+    },
+    {
+      "content_hash": "83a896457614b948857ad5ece70c7ca7d709132554794ed7cd16c3501623f743",
+      "heading": "DES-011 crosstalk プラグイン 設計書",
+      "position": 0,
+      "section_id": "dl-eve7d1"
     },
     {
       "content_hash": "857d916f8f60f0b7eefbc1aa742889ea79693e2b8cefa32d11bb20c3ed361156",
@@ -128,6 +168,12 @@
       "section_id": "dl-r7trzq"
     },
     {
+      "content_hash": "90f62e213f74075476fd2716f9b2f869ee9acab7af2242b67cd8b75ba44fee41",
+      "heading": "6. 承認と安全の設計",
+      "position": 23,
+      "section_id": "dl-yhgb16"
+    },
+    {
       "content_hash": "9652bfb7ea160f2a39b0eb0a966901e58fbaa82c3d5929c334f31570154ade8a",
       "heading": "4.6 CSM の候補からの提案と送信（AI が行う）",
       "position": 17,
@@ -146,10 +192,10 @@
       "section_id": "dl-f28zsh"
     },
     {
-      "content_hash": "b2ee026a61f80cfab9bb9df538d36cf6d3545f8f072381bd54e4eea1c0c17dc6",
-      "heading": "10. 保証しないこと",
-      "position": 33,
-      "section_id": "dl-hgg4px"
+      "content_hash": "a94362a4f66641f111be6b4db22db8b36617a6bddb0a970dee6fb7b5a5927c93",
+      "heading": "4.7 回答の受け取りと未着の検知",
+      "position": 18,
+      "section_id": "dl-a58d56"
     },
     {
       "content_hash": "b2efdfd2fe2b746c44ebb1a57bb27d2036fd358a20027ba5c358c118dea634ad",
@@ -170,7 +216,7 @@
       "section_id": "dl-0pc1ej"
     },
     {
-      "content_hash": "d59928f440279cbc86db07b1b31f97861a7289fb9504f621c83f0fe541c0f05d",
+      "content_hash": "c46a64c799e9873a511331912698f3135f077d9f10975dcb97f2903c0eeac1cf",
       "heading": "2.4 設計上の制約",
       "position": 6,
       "section_id": "dl-qh0dtr"
@@ -192,12 +238,6 @@
       "heading": "6.3 外部データの扱い",
       "position": 26,
       "section_id": "dl-55ymsr"
-    },
-    {
-      "content_hash": "f2e062f234e3ae7df584797152e03d5c650a0753f8357ef26f69fb9e4145d052",
-      "heading": "6.1 承認",
-      "position": 24,
-      "section_id": "dl-y620x4"
     },
     {
       "content_hash": "f51215e14fdd083d3b1f17049380e6e75d3579d574e28e8f72fd9df3ab7e8491",
