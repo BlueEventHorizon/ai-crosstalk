@@ -1,4 +1,8 @@
-# crosstalk 検証ログ（Orca 実機）
+---
+doc_link_id: dl-rj0a6c
+---
+
+# crosstalk 検証ログ（Orca 実機）<!-- dl-fkf9x8 -->
 
 他のセッションへ実際に送信した内容と結果の記録。要件としての結論は `requirements/APP-003_crosstalk-overview_spec.md` の「検証結果」に集約し、本ファイルは根拠となる生の記録を持つ。
 
@@ -6,7 +10,7 @@
 - 送信はすべて `orca terminal send --terminal <端末> --text "<本文>" --enter --wait-submit 10 --json`
 - 時刻は日本時間
 
-## 検証環境
+## 検証環境<!-- dl-g7trwh -->
 
 | 対象                | 版                                                                              |
 | ------------------- | ------------------------------------------------------------------------------- |
@@ -26,7 +30,7 @@
 | 4 | 2.1.284              |
 | 5 | 2.1.284              |
 
-## 送信一覧
+## 送信一覧<!-- dl-e7e7e3 -->
 
 | # | 日時             | 宛先                                                                                            | 端末                                      | 種別   | 承認 | 依頼ID（Orca の requestId）                                                 |
 | - | ---------------- | ----------------------------------------------------------------------------------------------- | ----------------------------------------- | ------ | ---- | --------------------------------------------------------------------------- |
@@ -42,7 +46,7 @@
 - #4 は、ユーザーの承認は得たが、承認の時点で本文の全文は提示していなかった（#3 と宛先名・依頼IDだけが異なる同形式）
 - #2 の時刻は、受信側の画面に出た応答時刻。#3 は送信直前の時刻
 
-## #1 work-2（Claude Code）: 人間の入力と区別できるかの質問
+## #1 work-2（Claude Code）: 人間の入力と区別できるかの質問<!-- dl-s1tt7f -->
 
 本文:
 
@@ -58,7 +62,7 @@
 - 受信側の権限モードは `auto`
 - 受信側は、以前届いたメッセージの送信元を、本文冒頭の自己申告だけを根拠に判断していた
 
-## #2 wt-codex（Codex）: 状態の記録を見る質問
+## #2 wt-codex（Codex）: 状態の記録を見る質問<!-- dl-9ysc18 -->
 
 本文:
 
@@ -72,7 +76,7 @@
 - Orca の `agents[]` は 0 件のまま。`state` も `lastAssistantMessage` も記録されなかった（Claude Code では記録される）。Orca の status hook は Codex 向けに導入済みだが、この Codex では記録されなかった。原因は未確認
 - 送信結果は `input_accepted` と `turn_started` の両方を返した
 
-## #3 wt-codex（Codex）: 返信コマンドによる回答（依頼ID `t1`）
+## #3 wt-codex（Codex）: 返信コマンドによる回答（依頼ID `t1`）<!-- dl-h60z77 -->
 
 本文（1 行で送信）:
 
@@ -86,7 +90,7 @@
 - 送信側に届いた回答（ユーザーの入力と同じ形）: `[crosstalk 回答 ID: t1] /Users/moons/data/dev/moons/ai_tools/meta-plugin-worktrees/wt-codex`
 - 返信コマンドの結果に警告が出た: 入力は受理されたがターンの開始を観測できず、Enter が届いていない可能性がある。返信は 1 通届いた
 
-## #4 wt-claude（Claude Code）: 返信コマンドによる回答（依頼ID `t2`）
+## #4 wt-claude（Claude Code）: 返信コマンドによる回答（依頼ID `t2`）<!-- dl-vcpt4z -->
 
 本文（1 行で送信）:
 
@@ -101,25 +105,25 @@
 - 返信コマンドの結果に、#3 と同じ警告が出た。受信側は、警告の指示に従い、同じ依頼IDで `--retry-request` を付けて再確認した（再送ではなく受領記録の再生）。返信は 1 通届いた
 - 受信側の transcript の記録: この入力は `origin: {kind: "human"}`、`promptSource: "typed"`
 
-## 受信側が送信元を判別できるかの確認（Codex）
+## 受信側が送信元を判別できるかの確認（Codex）<!-- dl-vwtrvf -->
 
 - 受信側 Codex の記録（`~/.codex/sessions/` 配下のセッションファイル）で、#2・#3 の本文は `role: user`、`UserMessage`、`client_authored: false`、`user_input_order`（0 と 2）として記録されていた
 - `client_authored` が付いている他の記録は、システムが入れる `<environment_context>` のみ（8 件）。人間が打った入力の実例が無く、`false` が人間の入力と区別する印かどうかは確定できない
 - 確定するには、`wt-codex` で人間が 1 通打ち、同じ項目を比較する
 
-## 送信側が処理中に返信が届いたときの間接的な確認
+## 送信側が処理中に返信が届いたときの間接的な確認<!-- dl-yrqq1z -->
 
 - 本セッション（送信側）の記録に、処理中に打たれたユーザー入力が `promptSource: "queued"`、`origin: {kind: "human"}` として 2 件あり、処理中のターンの中で渡されていた
 - Orca の送信は端末への入力なので、返信も同じ扱いになると考えられる。返信での直接確認はしていない
 
-## herdr の読み取り確認（送信なし）
+## herdr の読み取り確認（送信なし）<!-- dl-hsmcdm -->
 
 - 2026-09-29、本セッション（送信側）を herdr 上で再開した。`HERDR_ENV=1`、pane `wE:p1`
 - `herdr agent list` は、送信側自身（claude、working）、`wt-claude`（claude、idle、pane `wV:p1`）、`wt-codex`（codex、idle、pane `wW:p1`）を返した
 - 各エージェントの項目: `agent`（種別）、`agent_status`、`cwd`、`pane_id`、`terminal_title`。ブランチとリポジトリ名は無い
 - Codex も `agent_status` を返す（Orca の記録では Codex は取れなかった）
 
-## #5 wt-claude（Claude Code）: herdr での返信コマンドによる回答（依頼ID `h1`）
+## #5 wt-claude（Claude Code）: herdr での返信コマンドによる回答（依頼ID `h1`）<!-- dl-fhjevx -->
 
 送信: 送信側は herdr 上（pane `wE:p1`）。`herdr agent prompt wV:p1 "<本文>"`。送信前に `herdr agent list` で宛先が `wt-claude` の idle であることを確認した。
 
@@ -135,7 +139,7 @@
 - 回答は、送信側が別の作業（検証ログの記録）をしている最中に届き、システムから「ユーザーが処理中に送った新しいメッセージ」として、処理中のターンの中で渡された
 - 受信側の画面の読み取り（`herdr agent read`）では、末尾の入力欄付近しか取れず、返信コマンドの実行記録そのものは確認できなかった
 
-## #6 wt-codex（Codex）: herdr での返信コマンドによる回答（依頼ID `h2`）
+## #6 wt-codex（Codex）: herdr での返信コマンドによる回答（依頼ID `h2`）<!-- dl-4war7n -->
 
 送信: #5 と同じ方法。宛先は pane `wW:p1`。
 
@@ -148,7 +152,7 @@
 - 承認後、受信側は返信コマンドを実行し、送信側に回答が届いた（ユーザーの入力と同じ形）: `[crosstalk 回答 ID: h2] /Users/moons/data/dev/moons/ai_tools/meta-plugin-worktrees/wt-codex`
 - 受信側 Codex の記録: `client_authored: false`、`user_input_order: 4`。Orca 経由の記録と同じで、人間が打った入力との比較ができないため、判別できるかは確定できない
 
-## #7 wt-claude-test（Claude Code）: CSM での返信（依頼ID `c1`）
+## #7 wt-claude-test（Claude Code）: CSM での返信（依頼ID `c1`）<!-- dl-g4wp1n -->
 
 送信: 送信側は herdr 上の Claude Code（セッション名 `meta-plugin-da` [c962d9]）。`SendMessage` で宛先 `wt-claude-test`（識別子 [bacfc0]）に送った。宛先は送信の直前に `ListAgents` で解決し、候補は 1 件（idle）だった。同じセッションの名前は、少し前には `wt-claude-ba` だった（識別子は同じ）。
 
@@ -167,20 +171,20 @@
 - 送信側の `msg_id`（`39152283-…`）が、受信側の記録の `msg_id` と一致した
 - 権限モード: 送信側・受信側とも prompting のクラス（auto を含む）。承認の確認は出なかった
 
-## Codex の人間の入力との比較（2026-09-29 18:30）
+## Codex の人間の入力との比較（2026-09-29 18:30）<!-- dl-ed354w -->
 
 - ユーザーが `wt-codex` の画面で「Hello」と打った。受信側 Codex の記録では、`client_authored: false`、`user_input_order: 7`
 - 同じ記録の送信された入力（#6、依頼ID `h2`）と、記録の項目を比べた（時刻・ID・本文・順序を除く）。違いは `user_input_order` の値だけで、項目の有無や値に区別できる印は無かった
 - 結論: Codex の記録では、Orca / herdr 経由の入力と、人間が打った入力を区別できない。`client_authored` は人間の入力でも `false`
 
-## herdr 経由で受信側が送信元を判別できるかの確認
+## herdr 経由で受信側が送信元を判別できるかの確認<!-- dl-5efcey -->
 
 - 受信側 `wt-claude` の記録（#5）: `origin: {kind: "human"}`、`promptSource: "typed"`、`turnOrigin: "human"`、`permissionMode: "auto"`。Orca 経由と同じく、人間が打った入力として記録される
 - 受信側 `wt-codex` の記録（#6）: 上記のとおり Orca 経由と同じ
 
-## 未検証
+## 未検証<!-- dl-vyse39 -->
 
-## #7 wt-claude（herdr、Claude Code）: crosstalk の send 実装のための送信結果の形の確認（依頼ID `6d3c50`、2026-10-06）
+## #7 wt-claude（herdr、Claude Code）: crosstalk の send 実装のための送信結果の形の確認（依頼ID `6d3c50`、2026-10-06）<!-- dl-hcdjgy -->
 
 - 目的: herdr agent prompt の応答の実際の形を取得し、send の受領の判定と fixture を実出力から作る
 - 承認: ユーザーが、宛先と本文の全文を提示した上で「送信を進めてください」と明示（1 通だけ）
@@ -202,14 +206,14 @@
 - 受領の判定に使う値: `result.type` が `agent_prompted`
 - 返ってきた agent の `agent_status` は送信直前と同じ idle（送信直後の状態。受信側が処理を始めたかは、この応答からは分からない）
 
-## TASK-009 実機の読み取り確認（2026-10-06。送信は行っていない）
+## TASK-009 実機の読み取り確認（2026-10-06。送信は行っていない）<!-- dl-bh7wx1 -->
 
 - 版: Orca 1.4.221 / herdr 0.9.3 / Claude Code 2.1.291 / Codex CLI 0.160.1
 - herdr 管理下のセッションで実行: detect → herdr、resolve（自分自身を除外、repo / branch は取得不可、state なし）、state（自分は working、他は idle）、watch（2 秒で timed_out、状態つき）、compose（ヘッダ 1 行、返信コマンドは自分の pane）
 - Orca 管理下のセッションで実行: detect → orca、resolve（7 件、自分自身を除外、state なし）、state（Claude Code の wt-claude は idle＝worktree ps の done、Codex の wt-codex は idle＝画面の入力待ちの並び、自分は working）、watch（2 秒で timed_out、状態つき）
 - 未確認: Orca × Codex の処理中の画面（観察できていない）、Orca の送信結果の実出力（送信が要るため TASK-013 で確認）
 
-## #8 wt-claude（Orca、Claude Code）: crosstalk.py による 1 往復（依頼ID `4b5ee1`、2026-10-06）
+## #8 wt-claude（Orca、Claude Code）: crosstalk.py による 1 往復（依頼ID `4b5ee1`、2026-10-06）<!-- dl-sn9y23 -->
 
 - 承認: ユーザーが、宛先と本文の全文を提示した上で「送ってよい」と明示（1 通だけ）
 - 通信路・宛先: Orca / meta-plugin の wt-claude（Claude Code）。送信直前の受信側の状態: idle（worktree ps の done）
@@ -225,7 +229,7 @@
 - 回答が送信側に届いた: `[crosstalk 回答 ID: 4b5ee1] /Users/moons/data/dev/moons/ai_tools/meta-plugin-worktrees/wt-claude`（依頼 ID が一致。ユーザーの入力と同じ形で届いた。受信側の承認の確認は出なかった）
 - 回答が届いたとき、送信側は watch を TaskStop で止め、止められた（SKILL.md の手順どおり）
 
-## #9 wt-codex（Orca、Codex）: crosstalk.py による 1 往復（依頼ID `3d2f00`、2026-10-06）
+## #9 wt-codex（Orca、Codex）: crosstalk.py による 1 往復（依頼ID `3d2f00`、2026-10-06）<!-- dl-n72qag -->
 
 - 承認: ユーザーが、宛先と本文の全文を提示した上で「この内容で送ってよい」と明示（1 通だけ）
 - 通信路・宛先: Orca / meta-plugin の wt-codex（Codex）。送信直前の受信側の状態: idle（画面の入力待ちの並び）
@@ -238,7 +242,7 @@
 - 回答が届いた: `[crosstalk 回答 ID: 3d2f00] /Users/moons/data/dev/moons/ai_tools/meta-plugin-worktrees/wt-codex`（依頼 ID が一致。受信側の承認の扱いは、ユーザーが対応）
 - 回答が届いたとき、送信側は watch を TaskStop で止めた
 
-## #10 wt-claude（herdr、Claude Code）: crosstalk.py による 1 往復（依頼ID `e8f6c5`、2026-10-07）
+## #10 wt-claude（herdr、Claude Code）: crosstalk.py による 1 往復（依頼ID `e8f6c5`、2026-10-07）<!-- dl-5sh9mr -->
 
 - 承認: ユーザーが、宛先と本文の全文を提示した上で「この内容で送ってよい」と明示（1 通だけ）
 - 通信路・宛先: herdr / pane wV:p1（meta-plugin の wt-claude、Claude Code）。送信直前の受信側の状態: idle
@@ -251,12 +255,12 @@
 - 回答が届いた: `[crosstalk 回答 ID: e8f6c5] /Users/moons/data/dev/moons/ai_tools/meta-plugin-worktrees/wt-claude`（依頼 ID が一致）
 - 回答が届いたとき、送信側は watch を TaskStop で止めた
 
-## #11 watch の上限時間での終了（未着の検知）の確認（2026-10-07。送信なし）
+## #11 watch の上限時間での終了（未着の検知）の確認（2026-10-07。送信なし）<!-- dl-1b56bs -->
 
 - 実行: `crosstalk.py watch --channel herdr --target wV:p1 --request-id none-sent-check`（既定の上限時間 60 秒、送信なし）
 - 結果: 60 秒後に終了。`timed_out: true`、`waited_seconds: 60`、終了時の受信側の状態 `idle`（根拠 `agent_status` の `idle`）。回答が届かない場合は、この終了が未着の合図になる
 
-## TASK-018 生きたスキルでの通し確認（2026-10-08〜09）
+## TASK-018 生きたスキルでの通し確認（2026-10-08〜09）<!-- dl-fark37 -->
 
 - 方法: 自然な依頼で `crosstalk:crosstalk` を起動し、SKILL.md の手順どおりに動くかを確かめた。送信は 1 通ごとに、宛先と本文の全文を示した承認（AskUserQuestion の「送信する」）を得てから行った
 - 版（確認した時点の値。場面ごとの版は取っていない）: Orca 1.4.222 / herdr 0.9.3 / Claude Code 2.1.294（受信側の画面は v2.1.293 と表示）。`references/channels.md` の版の表は Orca 1.4.221 / Claude Code 2.1.291 のままにして、通し確認の版は表の下の文と README に追記した（APP-003 にも同様）

@@ -1,0 +1,65 @@
+{
+  "doc_link_id": "dl-2d5ek1",
+  "indexed_hash": "d9d516b841b7905f26d000ed7eb365ca72e8f7c984dc50d17d663a910deb8a19",
+  "last_check": {
+    "result": "success"
+  },
+  "path": "docs/specs/crosstalk/requirements/FNC-014_channel-selection_spec.md",
+  "references": [],
+  "sections": [
+    {
+      "content_hash": "22d3ef72e0601e28533afa7845aebc55cffe5ecfa614bcf986fc0a1a9b1a54cc",
+      "heading": "前提条件",
+      "position": 3,
+      "section_id": "dl-c87sx3"
+    },
+    {
+      "content_hash": "2dc03044c5fcb655d7d090bef8893efdfebac0a1b1b05523409a6cafe797b4fc",
+      "heading": "未確定事項",
+      "position": 8,
+      "section_id": "dl-h4yeg8"
+    },
+    {
+      "content_hash": "4a4d4202263d277272576536c86912c3a629842768383e80e2de467dd10cebff",
+      "heading": "メタデータ",
+      "position": 1,
+      "section_id": "dl-5ejm0y"
+    },
+    {
+      "content_hash": "5c5f711d0fc3763acf095732c2d61e17f137b95e1be33349bd3a0d054405c315",
+      "heading": "概要",
+      "position": 2,
+      "section_id": "dl-fgf3tf"
+    },
+    {
+      "content_hash": "7179686b6896ca927fa83ade6bdda848ab750eda52b0190f29a7a42f300c8990",
+      "heading": "判定",
+      "position": 5,
+      "section_id": "dl-8w4978"
+    },
+    {
+      "content_hash": "80b7448abffe7ef453d7f578fd1e55a8bad04263c3dce9621ef5d3569cba24e3",
+      "heading": "ユーザーへの提示",
+      "position": 6,
+      "section_id": "dl-xcz6tg"
+    },
+    {
+      "content_hash": "a8a5e1aaf17b0bcb9d4f95c69751c111f709f015c2a86273faeb13276c76362f",
+      "heading": "エラーケース",
+      "position": 7,
+      "section_id": "dl-ekhhx6"
+    },
+    {
+      "content_hash": "e12833dbd6070ca5a8ba85b04fdb4e8684a4eeba6560570cb101e3b993b41285",
+      "heading": "FNC-014 通信路の判定 要件定義書",
+      "position": 0,
+      "section_id": "dl-8v8ark"
+    },
+    {
+      "content_hash": "e7c953055369f50810ffb9f2c672ab96d3100103fef5d2fb1758d792b9e34664",
+      "heading": "要件一覧",
+      "position": 4,
+      "section_id": "dl-9sfn0c"
+    }
+  ]
+}

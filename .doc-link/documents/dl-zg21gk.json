@@ -1,0 +1,79 @@
+{
+  "doc_link_id": "dl-zg21gk",
+  "indexed_hash": "83248fb81a6cfb20e0c3f3b78fe7cb6ae9158696c58aa7696aafea05d37798ad",
+  "last_check": {
+    "result": "success"
+  },
+  "path": "docs/rules/plugin_uv_usage_rules.md",
+  "references": [
+    {
+      "check": {
+        "found_path": "docs/rules/plugin_implementation_guidelines.md",
+        "result": "match",
+        "scope": "docs/rules"
+      },
+      "kind": "document",
+      "position": 0,
+      "recorded_path": "plugin_implementation_guidelines.md",
+      "source_section_id": null,
+      "target_doc_id": "dl-d38jgz",
+      "target_section_id": null
+    }
+  ],
+  "sections": [
+    {
+      "content_hash": "06d09bb6f5f224b0ad7478db06af91d5f65f6c460a3cfc7916aeb68abe0bde80",
+      "heading": "依存の宣言の置き場",
+      "position": 2,
+      "section_id": "dl-yedy6x"
+    },
+    {
+      "content_hash": "38f6b680d46f83049b99340e8f7190be174bbdc493ad8f29457be58b68bfb21e",
+      "heading": "更新",
+      "position": 6,
+      "section_id": "dl-b9mcw8"
+    },
+    {
+      "content_hash": "4ce7cace25de3af13879a3c527d31b2ad985866493a91809d5128153c94ef080",
+      "heading": "公開直後の版を取り込まない",
+      "position": 7,
+      "section_id": "dl-j32yh1"
+    },
+    {
+      "content_hash": "88ec3846b4c2175e893bdb88d78c393750569ff24a98756a90c6fa5564076d17",
+      "heading": "ロック",
+      "position": 5,
+      "section_id": "dl-z049nm"
+    },
+    {
+      "content_hash": "90de54628773ea29b204fe78f331060743a5656cfd281a7cd7752bcaab609e64",
+      "heading": "依存の追加と削除 [MANDATORY]",
+      "position": 4,
+      "section_id": "dl-4rzwgz"
+    },
+    {
+      "content_hash": "96febcaeae73d83be9d31f06ac469d2d8568dab5ad661f7d252b748671450d9f",
+      "heading": "Python の版",
+      "position": 8,
+      "section_id": "dl-sxz1mm"
+    },
+    {
+      "content_hash": "9ba17a4c014b973ab6f4545f6376ae85a7238a3cd6bd560c7e6acc42dbae54e3",
+      "heading": "適用範囲",
+      "position": 1,
+      "section_id": "dl-ht7ycx"
+    },
+    {
+      "content_hash": "cd1f15ad254464aeefa364c3874127ab1b215f121fc97a42e759d95b5b9d4019",
+      "heading": "uv 利用ルール",
+      "position": 0,
+      "section_id": "dl-vbh39f"
+    },
+    {
+      "content_hash": "f1059e6a492cc37c5abd392c0f0e74dbe1a84893e11febbdc87be7d6bba26c22",
+      "heading": "実行 [MANDATORY]",
+      "position": 3,
+      "section_id": "dl-g8w64t"
+    }
+  ]
+}

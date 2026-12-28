@@ -1,0 +1,10 @@
+{
+  "applied_hash": "41400bc896fe8100e058a9825f552eaac29fc92291a21cb2af30baf73487337d",
+  "content_hash": "",
+  "doc_link_id": "dl-d7qqg2",
+  "keywords": [],
+  "purpose": "",
+  "summary": [],
+  "tasks": [],
+  "title": "ADR-013 回答の未着を、バックグラウンドのタイマーで検知する"
+}

@@ -1,0 +1,77 @@
+{
+  "doc_link_id": "dl-vs4jqe",
+  "indexed_hash": "0b4adbe1f3b9061ae7e2a2d9a19914ac9412a7c66e42d22decd384c428a054e2",
+  "last_check": {
+    "result": "success"
+  },
+  "path": "docs/specs/crosstalk/requirements/FNC-016_approved-sending_spec.md",
+  "references": [],
+  "sections": [
+    {
+      "content_hash": "2268c7c4a0aa33e715076145dcbf3c25ae4c1a5bda742c737b4898d4271337ad",
+      "heading": "FNC-016 承認を経た送信 要件定義書",
+      "position": 0,
+      "section_id": "dl-08nb0q"
+    },
+    {
+      "content_hash": "22c1d200f88d4486496d1a2b35c8fc65a3c60be48a52bfcfb150c34a063a25e5",
+      "heading": "エラーケース",
+      "position": 9,
+      "section_id": "dl-kng5nn"
+    },
+    {
+      "content_hash": "453a7437ddb20627f15de845a3c1db745459ad2d4d38d3825fa43a9add39b521",
+      "heading": "概要",
+      "position": 2,
+      "section_id": "dl-ywabeq"
+    },
+    {
+      "content_hash": "52a6c1a4223b0cd3e1d5f455acd6b24bf32529015809e00fcbf303015e56f83b",
+      "heading": "未確定事項",
+      "position": 10,
+      "section_id": "dl-tf22vf"
+    },
+    {
+      "content_hash": "6294c02aea453c9100a3d1f7119657994f3d7676acc2d3a6979975221c440f8b",
+      "heading": "要件一覧",
+      "position": 4,
+      "section_id": "dl-y8er8b"
+    },
+    {
+      "content_hash": "6e6032900722285b3be99128c6a08d2cc648f22477165893c3c2bca4256119c7",
+      "heading": "ヘッダ",
+      "position": 6,
+      "section_id": "dl-sxx5sx"
+    },
+    {
+      "content_hash": "8201906b8a5b9d92cfa21b6abcd8f751c393f8d5832c32e44959e978236d3dec",
+      "heading": "送信前の状態確認",
+      "position": 7,
+      "section_id": "dl-j7mqtp"
+    },
+    {
+      "content_hash": "b3e822329db92583b63508df167789dede802152258fa2d5146c6ee2b543666c",
+      "heading": "メタデータ",
+      "position": 1,
+      "section_id": "dl-0ck77y"
+    },
+    {
+      "content_hash": "bb24e5a388aad5356274f0a500e3be3f864b7e088eeb8f59981b76c6d59e75c3",
+      "heading": "前提条件",
+      "position": 3,
+      "section_id": "dl-4hxcgh"
+    },
+    {
+      "content_hash": "c87c35d31a11bf643f361e24183f1f53039ff03652341ba30a60aeef4d517ca9",
+      "heading": "承認 [MANDATORY]",
+      "position": 5,
+      "section_id": "dl-046fan"
+    },
+    {
+      "content_hash": "d5a0010f6f79b22e570883a1c9ee1ac0823b06037bd22a15e1d6a6afe7f724b7",
+      "heading": "送信後",
+      "position": 8,
+      "section_id": "dl-fjfnm6"
+    }
+  ]
+}

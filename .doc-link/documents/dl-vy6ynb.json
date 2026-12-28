@@ -1,0 +1,61 @@
+{
+  "doc_link_id": "dl-vy6ynb",
+  "indexed_hash": "d9bdb338194ef6f29b365f76b26a045dfae08b2fe02a563d6c51e671a6925d25",
+  "last_check": {
+    "result": "success"
+  },
+  "path": "docs/rules/plugin_claude_code_reference.md",
+  "references": [
+    {
+      "check": {
+        "found_path": "docs/rules/plugin_claude_code_authoring_guide.md",
+        "result": "match",
+        "scope": "docs/rules"
+      },
+      "kind": "document",
+      "position": 0,
+      "recorded_path": "plugin_claude_code_authoring_guide.md",
+      "source_section_id": null,
+      "target_doc_id": "dl-9erywf",
+      "target_section_id": null
+    }
+  ],
+  "sections": [
+    {
+      "content_hash": "2ae826309baf81e424dcc66d55fde26e94638c7e46794434a64bf1b0541ea358",
+      "heading": "出典の記し方",
+      "position": 1,
+      "section_id": "dl-d3bq8a"
+    },
+    {
+      "content_hash": "a5c2b3648d4867597d238eabba9c947724a7323069da4aec91444157090bf76e",
+      "heading": "2. `subagent_type` の値域",
+      "position": 4,
+      "section_id": "dl-4t2df6"
+    },
+    {
+      "content_hash": "caa6c2e9ab9ef563721880bc85173ebd87fcbc31f867dd344d33f53756a4435b",
+      "heading": "1. 起動経路 5 種と短縮名称",
+      "position": 2,
+      "section_id": "dl-ea3gm3"
+    },
+    {
+      "content_hash": "dd4ecd71a6b51872294ff34b34f8f7444e19999c4643ea66c27323569eb11a34",
+      "heading": "Claude Code リファレンス（SKILL / プラグイン / Agent）",
+      "position": 0,
+      "section_id": "dl-5spez3"
+    },
+    {
+      "content_hash": "de384b45299333d26433b5ea4e8744a592d5597d2cd1f9e8348d587b9710129a",
+      "heading": "`context: fork` の不具合",
+      "position": 3,
+      "section_id": "dl-j03w22"
+    },
+    {
+      "content_hash": "ef729dea3274135c29967d3f32afdbe72d6c6bfa8049942ee0a481f0bdfaedd4",
+      "heading": "3. Agent の起動に関する観測",
+      "position": 5,
+      "section_id": "dl-s3n4yv"
+    }
+  ]
+}

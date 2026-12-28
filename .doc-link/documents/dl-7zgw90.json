@@ -1,0 +1,47 @@
+{
+  "doc_link_id": "dl-7zgw90",
+  "indexed_hash": "849fc578bd395dac974bdfbc6bcc7cea23861fb3906cad08e73b8c57bfbe4f46",
+  "last_check": {
+    "result": "success"
+  },
+  "path": "docs/specs/crosstalk/requirements/SEC-001_messaging-safety_spec.md",
+  "references": [],
+  "sections": [
+    {
+      "content_hash": "52bce6602c754bd0d055a00253ace966eb7b87cf1a5613e4d8d2160f5692cd44",
+      "heading": "SEC-001 セッション間通信の安全規則 要件定義書",
+      "position": 0,
+      "section_id": "dl-vtdys3"
+    },
+    {
+      "content_hash": "57206070f1b5cdf63bb84099ee8bd1ef89fbc780429c2fa8d389a045f37a4859",
+      "heading": "要件一覧",
+      "position": 3,
+      "section_id": "dl-b9brh1"
+    },
+    {
+      "content_hash": "8e94f63afd47f0a3a12d5693ff012a606ce5586c42fd180a31536ce81802e17b",
+      "heading": "前提とする制約",
+      "position": 4,
+      "section_id": "dl-58p3a2"
+    },
+    {
+      "content_hash": "91c3220b629e47f02ddd4b16b4627eb38cd5e8a9810dc9619cb2142805308641",
+      "heading": "未確定事項",
+      "position": 5,
+      "section_id": "dl-j2sxhm"
+    },
+    {
+      "content_hash": "b4dff06aba9b7efa859e106f4f1070234cec822c186a3ffcf723a77840439681",
+      "heading": "メタデータ",
+      "position": 1,
+      "section_id": "dl-epch3y"
+    },
+    {
+      "content_hash": "bf6f3444ca653aea2fb92d270b4de28f396c41bca9802144a49f5c5379a29e53",
+      "heading": "概要",
+      "position": 2,
+      "section_id": "dl-w214pj"
+    }
+  ]
+}

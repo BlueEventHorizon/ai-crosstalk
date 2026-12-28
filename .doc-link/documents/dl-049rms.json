@@ -1,0 +1,77 @@
+{
+  "doc_link_id": "dl-049rms",
+  "indexed_hash": "db9022248cad902415e7e9cd39e18d2f4c65f8cc4ef97d985ae2d375b6f5f092",
+  "last_check": {
+    "result": "success"
+  },
+  "path": "docs/specs/crosstalk/requirements/FNC-015_destination-resolution_spec.md",
+  "references": [],
+  "sections": [
+    {
+      "content_hash": "239f559a1354a612bc4cbb7de542a61a0cb66aaad0da485c9132e51d62fef999",
+      "heading": "解決",
+      "position": 6,
+      "section_id": "dl-k38dtb"
+    },
+    {
+      "content_hash": "38fb0ae09de8bde70897aa4b4879c10b910275cd051b76d4bea166065a29781b",
+      "heading": "未確定事項",
+      "position": 10,
+      "section_id": "dl-v551hc"
+    },
+    {
+      "content_hash": "447dd5bdedb0e62b84caf62a7984c5c6f9ba74173ec35a1d1861f6910f76ea43",
+      "heading": "解決結果",
+      "position": 7,
+      "section_id": "dl-5d1a76"
+    },
+    {
+      "content_hash": "54aea129a32714a8508586a89a057f7b98dffdb84353ec9952ecdcef125c5637",
+      "heading": "メタデータ",
+      "position": 1,
+      "section_id": "dl-revgfc"
+    },
+    {
+      "content_hash": "7028fd387adee83a4ec66c5a8234d66f21aea5e22bd839160a8c33c59b14a069",
+      "heading": "前提条件",
+      "position": 3,
+      "section_id": "dl-jar15c"
+    },
+    {
+      "content_hash": "725d57716175841ec212c6fe174291aab645a8f000a7f3d1e09a0c6653aca9c5",
+      "heading": "指定",
+      "position": 5,
+      "section_id": "dl-8b1t08"
+    },
+    {
+      "content_hash": "b0bff9e9889e5a06d494023484c547c12c2d5e3d854dd1737a867e26dd425be8",
+      "heading": "要件一覧",
+      "position": 4,
+      "section_id": "dl-ke35v2"
+    },
+    {
+      "content_hash": "bf37952e4a781dcd3bcfe6c4fb19b5052d65cebb2bb97dd6fd22c0fd4fa102fa",
+      "heading": "CSM の候補からの提案",
+      "position": 8,
+      "section_id": "dl-s1ba2j"
+    },
+    {
+      "content_hash": "ca89d7578b583dfd22806bdddb97a9db1ff040a9daec5f04c6b6a7499f1ad719",
+      "heading": "概要",
+      "position": 2,
+      "section_id": "dl-erepfj"
+    },
+    {
+      "content_hash": "cd6d0bd1e02a4a5cc0067712d5a38486607723fc0cce8a62e3b9464c2c0c4940",
+      "heading": "FNC-015 宛先解決 要件定義書",
+      "position": 0,
+      "section_id": "dl-bxj99g"
+    },
+    {
+      "content_hash": "fc3bbfaca123b1f7bcac6a81442d0a17c8a84ef1753eaabf04a7dc90267e6bfe",
+      "heading": "エラーケース",
+      "position": 9,
+      "section_id": "dl-gdxy1v"
+    }
+  ]
+}
